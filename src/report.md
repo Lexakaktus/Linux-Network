@@ -1,10 +1,9 @@
 ## Part 1. Инструмент ipcalc
 
-1. 
-1. Сети и маски 
++ 1.1  Сети и маски 
 uf
 
 
-2. localhost
++ 1.2. localhost
 
 efie
