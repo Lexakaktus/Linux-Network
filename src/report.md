@@ -1,7 +1,7 @@
 ## Part 1. Инструмент ipcalc
 
 + 1.1  Сети и маски <br>
-* uf
+    * uf
 
 
 + 1.2. localhost
