@@ -4,6 +4,6 @@
 uf
 
 
-1. 2. localhost
+1. localhost
 
 efie
