@@ -56,5 +56,62 @@
 
 ## Part 2. Статическая маршрутизация между двумя машинами
 
+ + С помощью команды ip a смотрим существующие сетевые интерфейсы
+  
+  ws1:  
+ ![Alt text](images/2.0.ipa.ws1.png) 
+ ws2:  
+ ![Alt text](images/2.0.ipa.ws2.png)
 
+ + устанавливаем статические адреса, изменив файл /etc/netplan/00-installer-config.yaml  
+
+ ws1 - 192.168.100.10 , маска /16 :  
+ ![Alt text](images/2.0.config.ws1.png)
+
+ ws2 - 172.24.116.8 , маска /12 :  
+ ![Alt text](images/2.0.config.ws2.png)
+
+ + перезапускаем сервис сети с помощью команды netplan apply; командой netstat -nr проверяем адреса машин
+ 
+ ws1:
+ ![Alt text](images/2.0.apply.ws1.png)
+ 
+ ws2:
+ ![Alt text](images/2.0.apply.ws2.png)
+
+#### 2.1.  Добавление статического маршрута вручную
++ добаляем маршрут от одной машины к другой и обратно с помощью команды вида ip r add
+  ws1:  
+  ![Alt text](images/2.1.1.ws1.png)
+
+  ws2:  
+  ![Alt text](images/2.1.1.ws2.png)
+(netstat -nr для проверки успешного выполнения команды)
++ пингуем соединение между ws1 и ws2 
+
+ws1: 
+![Alt text](images/2.1.ping.ws1.png)
+
+ws2: 
+![Alt text](images/2.1.ping.ws2.png)
+
+####  2.2. Добавление статического маршрута с сохранением
++ меняем файл /etc/netplan/00-installer-config.yaml в каждой машине, добавляя маршрут от одной машины к другой 
+
+ws1:
+![Alt text](images/2.2.1.ws1.png)
+
+ws2: 
+![Alt text](images/2.2.1.ws2.png)
+
++ снова пингуем соединение 
+
+ws1:  
+ ![Alt text](images/2.2.2.ws1.png)
+
+ws2:  
+![Alt text](images/2.2.2.ws2.png)
+
+
+## Part 3. Утилита iperf3
 
