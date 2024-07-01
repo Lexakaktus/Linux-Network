@@ -129,7 +129,8 @@ ws2:
 
 ## Part 4. Сетевой экран
 
- #### 4.1. Утилита iptables  
+#### 4.1. Утилита iptables  
+
 
   + изменяем файл /etc/firewall.sh  
    ws1:   
