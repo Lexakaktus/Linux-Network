@@ -198,6 +198,6 @@ ws2:
 
 1. Выполняем на роутерах команду `sysctl -w net.ipv4.ip_forward=1`
    
-+ r1:  ![Alt text](images/5.2.1.r1.png)
-+ r2:  ![Alt text](images/5.2.1.r2.png)
+   + r1:  ![Alt text](images/5.2.1.r1.png)
+   + r2:  ![Alt text](images/5.2.1.r2.png)
 
