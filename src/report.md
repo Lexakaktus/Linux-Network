@@ -175,7 +175,7 @@ ws2:
    + r2:  
      ![Alt text](images/5.1.0.r2.png)
 
-2. командой `ip -4 a` проверяем, что верно задали адреса машин
+2. Командой `ip -4 a` проверяем, что верно задали адреса машин
 
    + ws11:  
     ![Alt text](images/5.1.1.0ip4.ws11.png)
@@ -187,3 +187,11 @@ ws2:
      ![Alt text](images/5.1.1.0ip4.r1.png)
    + r2:  
      ![Alt text](images/5.1.1.0ip4.r2.png)
+
+3. Пингуем ws22 с ws21 :  
+![Alt text](images/5.1.1.1ping.ws22_ws21.png)
+
+4. Пингуем r1 с ws11 :  
+![Alt text](images/5.1.1.1ping.r1_ws1.png)
+
+
