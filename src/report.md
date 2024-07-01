@@ -131,15 +131,16 @@ ws2:
 
  #### 4.1. Утилита iptables  
 
-  + изменяем файл /etc/firewall.sh 
+  + изменяем файл /etc/firewall.sh  
    ws1:   
   ![Alt text](images/4.1.0.ws1.png)  
    ws2:  
   ![Alt text](images/4.1.0.ws2.png)   
 
 + 
-   `chmod +x /etc/firewall.sh`
+   `chmod +x /etc/firewall.sh`  
   `/etc/firewall.sh`  
+
 ws1:  
 ![Alt text](images/4.1.1.ws1.png)
 
