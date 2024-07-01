@@ -150,8 +150,7 @@ ws2:
 #### 4.2 Утилита nmap
 
 + ws1 `ping 172.24.116.8`:  
-
- ![Alt text](images/4.2.1.ws1.png) не пингуется
+  ![Alt text](images/4.2.1.ws1.png) не пингуется
 + ws2 `ping192.168.100.10`:
 ![Alt text](images/4.2.1.ws2.png) 
 
