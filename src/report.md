@@ -160,3 +160,30 @@ ws2:
 ![Alt text](images/4.2.1.1.nmap.ws1.png)
 
 ## Part 5. Статическая маршрутизация сети
+
+#### 5.1. Настройка адресов машин
+1. Настраиваем конфигурации машин в /etc/netplan/00-installer-config.yaml  
+
+   + ws11:  
+     ![Alt text](images/5.1.0.ws11.png)
+   + ws21:  
+     ![Alt text](images/5.1.0.ws21.png)
+   + ws22:  
+     ![Alt text](images/5.1.0.ws22.png)
+   + r1:  
+     ![Alt text](images/5.1.0.r1.png)
+   + r2:  
+     ![Alt text](images/5.1.0.r2.png)
+
+2. командой `ip -4 a` проверяем, что верно задали адреса машин
+
+   + ws11:  
+    ![Alt text](images/5.1.1.0ip4.ws11.png)
+   + ws21:  
+     ![Alt text](images/5.1.1.0ip4.ws21.png)
+   + ws22:  
+     ![Alt text](images/5.1.1.0ip4.ws22.png)
+   + r1:  
+     ![Alt text](images/5.1.1.0ip4.r1.png)
+   + r2:  
+     ![Alt text](images/5.1.1.0ip4.r2.png)
