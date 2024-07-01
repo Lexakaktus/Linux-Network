@@ -139,7 +139,7 @@ ws2:
 
 + 
    `chmod +x /etc/firewall.sh`
-  `/etc/firewall.sh`
+  `/etc/firewall.sh`  
 ws1:  
 ![Alt text](images/4.1.1.ws1.png)
 
