@@ -207,3 +207,18 @@ ws2:
 
 #### 5.3. Установка маршрута по-умолчанию
 
+1. Настраиваем маршрут по умолчанию, для этого изменяем файл `/etc/netplan/00-installer-config.yaml` на каждой рабочей станции
+   + ws11:  ![Alt text](images/5.3.1.ws11.png)
+   + ws21:  ![Alt text](images/5.3.1.ws21.png)
+   + ws22:  ![Alt text](images/5.3.1.ws22.png)
+2. Командой `ip r` проверяем, что маршрут добавился в таблицу маршрутизации
+   + ws11:  ![Alt text](images/5.3.2.ws11.png)
+   + ws21:  ![Alt text](images/5.3.2.ws21.png)
+   + ws22:  ![Alt text](images/5.3.2.ws22.png)
+
+3. Пингуем 
+
+
+
+
+
