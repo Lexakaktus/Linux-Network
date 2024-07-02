@@ -204,3 +204,6 @@ ws2:
 2. изменяем файл  /etc/sysctl.conf
     + r1:  ![Alt text](images/5.2.2.r1.png)
     + r2 ![Alt text](images/5.2.2.r2.png)
+
+#### 5.3. Установка маршрута по-умолчанию
+
