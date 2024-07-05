@@ -259,7 +259,12 @@ ws2:
        ![Alt text](images/5.6.ws11.ping.png)
 
 
+## Part 6. Динамическая настройка IP с помощью DHCP 
 
+1. Для r2 настроим в файле `/etc/dhcp/dhcpd.conf` конфигурацию службы DHCP
+     + Указываем адрес маршрутизатора по-умолчанию, DNS-сервер и адрес внутренней сети:  ![Alt text](images/6.1.r2.png)  
+2. В файле resolv.conf пропишем nameserver 8.8.8.8  
+   +  ![Alt text](images/6.2.r2.png)
 
 
 
