@@ -264,7 +264,7 @@ ws2:
 1. Для r2 настроим в файле `/etc/dhcp/dhcpd.conf` конфигурацию службы DHCP
      + Указываем адрес маршрутизатора по-умолчанию, DNS-сервер и адрес внутренней сети:  ![Alt text](images/6.1.r2.png)  
 2. В файле resolv.conf прописываем nameserver 8.8.8.8  
-   +  ![Alt text](images/6.2.r2.png)
+   +  ![Alt text](images/6.2.r2.png)   
 
 
 3. 
@@ -275,7 +275,7 @@ ws2:
 + Пингуем ws22 с ws21 
     ![Alt text](images/6.3.ws22.pingws21.png)
 
-
+4. Указываем MAC адрес у ws11(10:10:10:10:10:BA), изменяем для этого `/etc/netplan/00-installer-config.yaml`
 
 
 
