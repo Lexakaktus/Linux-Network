@@ -276,6 +276,8 @@ ws2:
     ![Alt text](images/6.3.ws22.pingws21.png)
 
 4. Указываем MAC адрес у ws11(10:10:10:10:10:BA), изменяем для этого `/etc/netplan/00-installer-config.yaml`
+  + ![Alt text](images/6.4.ws11.png)
+
 
 
 
