@@ -254,7 +254,7 @@ ws2:
     + `tcpdump -n -i enp0s8 icmp` : 
        ![Alt text](images/5.6.r1.png)
 
-2. Пропингуем с ws11 несуществующий IP (например, 10.30.0.111)
+2. Пингуем с ws11 несуществующий IP (например, 10.30.0.111)
     + `ping -c 1 10.30.0.111`
        ![Alt text](images/5.6.ws11.ping.png)
 
@@ -263,12 +263,17 @@ ws2:
 
 1. Для r2 настроим в файле `/etc/dhcp/dhcpd.conf` конфигурацию службы DHCP
      + Указываем адрес маршрутизатора по-умолчанию, DNS-сервер и адрес внутренней сети:  ![Alt text](images/6.1.r2.png)  
-2. В файле resolv.conf пропишем nameserver 8.8.8.8  
+2. В файле resolv.conf прописываем nameserver 8.8.8.8  
    +  ![Alt text](images/6.2.r2.png)
 
 
-
-
+3. 
++ Перезагружаем службу DHCP командой `systemctl restart isc-dhcp-server`
+ ![Alt text](images/6.3.r2.sys.restIDS.png)
++ Командой `ip a` проверяем, что ws21 получила адрес 
+  ![Alt text](images/6.3.ws21.ip_a.png)
++ Пингуем ws22 с ws21 
+    ![Alt text](images/6.3.ws22.pingws21.png)
 
 
 
