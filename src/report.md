@@ -289,11 +289,16 @@ ws2:
  + Пингуем соединение: `ping -c 6 `
   ![Alt text](images/6.5.2.1.ws11.ping.png)
 
-
+6. Запросим с ws21 обновление ip адреса.
+  + Ip до обновления
   ![Alt text](images/6.5.3.1.ws21.ipa.png)
-  ![Alt text](images/6.5.3.2.ws21.dhclient.png)
+  + С помощью команды `sudo dhclient ` обновляем ip (`-v` для вывода дополнительной информации)
   ![Alt text](images/6.5.3.3.dhclientEnp0s8+ipA.png)
-  ![Alt text](images/6.5.3.3.ws210dhclientR.png)
+  + 
+  ![Alt text](images/6.5.3.3.dhclientEnp0s8+ipA.png)
+  
+
+
 
 ![Alt text](images/7.1.r2.nano.png)
 ![Alt text](images/7.1.r2.sApache2s.png)
