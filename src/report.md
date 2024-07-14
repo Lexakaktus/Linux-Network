@@ -300,20 +300,42 @@ ws2:
 
 
 
-![Alt text](images/7.1.r2.nano.png)
-![Alt text](images/7.1.r2.sApache2s.png)
-![Alt text](images/7.1.ws22.nano.png)
-![Alt text](images/7.1.ws22.sApache2s.png)
-![Alt text](images/7.2.1.r2.nano.png)
-![Alt text](images/7.2.2.r2.firewall.png)
-![Alt text](images/7.2.3.r1.pingtows22.png)
-![Alt text](images/7.2.3.ws22.pingtor1.png)
-![Alt text](images/7.3.r2.nano.new.png)
+## Part 7. NAT
+
+1. В файле /etc/apache2/ports.conf на ws22 и r1 изменяем строку Listen 80 на Listen 0.0.0.0:80
+ + r1
+  ![Alt text](images/7.1.r1.ports.nano.png)
+ + ws22 
+  ![Alt text](images/7.1.ws22.nano.png)
+2. Запускаем веб-сервер Apache командой `service apache2 start` на ws22 и r1
+  + r1
+  ![Alt text](images/7.2.r1.apache2.png)
+  + ws22
+  ![Alt text](images/7.1.ws22.sApache2s.png)
+
+3. Добавляем  в фаервол на r2 следующие правила:
+   1) Удаление правил в таблице filter - iptables -F;
+   2) Удаление правил в таблице "NAT" - iptables -F -t nat;
+   3) Отбрасывать все маршрутизируемые пакеты - iptables --policy FORWARD DROP
+     + /etc/firewall.sh 
+   ![Alt text](images/7.2.1.r2.nano.png)
+
+4. Запускаем  фаервол
+   + `sudo bash /etc/firewall.sh`
+    ![Alt text](images/7.2.2.r2.firewall.png)
+5. Пингуем соединение между ws22 и r1 
++ ![Alt text](images/7.2.3.r1.pingtows22.png)
++ ![Alt text](images/7.2.3.ws22.pingtor1.png)
++ ws22 не  «пингуется» с r1
+
+5. Добавляем в файл  /etc/firewall.sh ещё одно правило
+ +  Разрешаем маршрутизацию всех пакетов протокола ICMP
 ![Alt text](images/7.3.r2.nano.png)
 
-![Alt text](<images/правильные,настройки,конфига,для,r2 .png>)
 
-![Alt text](<images/Снимок экрана 2024-06-29 в 21.13.09.png>)
+![Alt text](images/7.3.r2.nano.new.png)
+
+
 
 
 
