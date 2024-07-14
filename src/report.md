@@ -293,8 +293,8 @@ ws2:
   + Ip до обновления
   ![Alt text](images/6.5.3.1.ws21.ipa.png)
   + С помощью команды `sudo dhclient ` обновляем ip (`-v` для вывода дополнительной информации)
-  ![Alt text](images/6.5.3.3.dhclientEnp0s8+ipA.png)
-  + 
+  ![Alt text](images/6.5.3.2.ws21.dhclient.png)
+  + Проверяем, обновилось ли ip 
   ![Alt text](images/6.5.3.3.dhclientEnp0s8+ipA.png)
   
 
