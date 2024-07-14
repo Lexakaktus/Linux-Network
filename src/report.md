@@ -266,7 +266,6 @@ ws2:
 2. В файле resolv.conf прописываем nameserver 8.8.8.8  
    +  ![Alt text](images/6.2.r2.png)   
 
-
 3. 
 + Перезагружаем службу DHCP командой `systemctl restart isc-dhcp-server`
  ![Alt text](images/6.3.r2.sys.restIDS.png)
@@ -278,12 +277,38 @@ ws2:
 4. Указываем MAC адрес у ws11(10:10:10:10:10:BA), изменяем для этого `/etc/netplan/00-installer-config.yaml`
   + ![Alt text](images/6.4.ws11.png)
 
-5. 
+5. Для r1 настроим аналогично r2, но сделаем выдачу адресов с жесткой привязкой к MAC-адресу (ws11) 
+ +  Настроим в файле `/etc/dhcp/dhcpd.conf` конфигурацию службы DHCP
+  ![Alt text](images/6.5.1.png)
+ + В файле resolv.conf прописываем nameserver 8.8.8.8 
+  ![Alt text](images/6.5.1.1.png)
+ + Перезагружаем службу DHCP командой `systemctl restart isc-dhcp-server` (Проверяем статус: `systemctl status isc-dhcp-server`)
+  ![Alt text](<images/6.5.1.2(restart IDS+checkup).png>)
+ + Командой `ip a` проверяем, что ws11 получила адрес 
+  ![Alt text](images/6.5.2.ws11.ipa.png)
+ + Пингуем соединение: `ping -c 6 `
+  ![Alt text](images/6.5.2.1.ws11.ping.png)
 
 
+  ![Alt text](images/6.5.3.1.ws21.ipa.png)
+  ![Alt text](images/6.5.3.2.ws21.dhclient.png)
+  ![Alt text](images/6.5.3.3.dhclientEnp0s8+ipA.png)
+  ![Alt text](images/6.5.3.3.ws210dhclientR.png)
 
+![Alt text](images/7.1.r2.nano.png)
+![Alt text](images/7.1.r2.sApache2s.png)
+![Alt text](images/7.1.ws22.nano.png)
+![Alt text](images/7.1.ws22.sApache2s.png)
+![Alt text](images/7.2.1.r2.nano.png)
+![Alt text](images/7.2.2.r2.firewall.png)
+![Alt text](images/7.2.3.r1.pingtows22.png)
+![Alt text](images/7.2.3.ws22.pingtor1.png)
+![Alt text](images/7.3.r2.nano.new.png)
+![Alt text](images/7.3.r2.nano.png)
 
+![Alt text](<images/правильные,настройки,конфига,для,r2 .png>)
 
+![Alt text](<images/Снимок экрана 2024-06-29 в 21.13.09.png>)
 
 
 
