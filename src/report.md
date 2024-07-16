@@ -349,6 +349,32 @@ ws2:
   + `telnet 10.20.0.20 8080`
   ![Alt text](images/7.5.r1.telnet.png)
 
+
+## Part 8.Знакомство с SSH Tunnels
+
+1. Запускаем на r2 фаервол с правилами из Части 7
+  + `sudo bash /etc/firewall.sh`
+    ![Alt text](<images/Снимок экрана 2024-07-14 в 16.14.51.png>)
+
+2. Запускаем веб-сервер Apache на ws22 только на localhost 
+  + в файле /etc/apache2/ports.conf изменяем строку Listen 80 на Listen localhost:80
+   ![Alt text](images/8.1.ws22.ports.nano.png)
+
+3. Воспользуемся Local TCP forwarding с ws21 до ws22, чтобы получить доступ к веб-серверу на ws22 с ws21
+  + `ssh -L 8080:localhost:80 10.20.0.20`
+   ![Alt text](<images/8.ws21.L.to ws22.png>)
+  +  подключились к  ws22 
+   ![Alt text](images/8.1.ws21.L.ws22.png)
+
+4. Воспользуемся Remote TCP forwarding c ws11 до ws22, чтобы получить доступ к веб-серверу на ws22 с ws11
+  + `ssh -R 8080:localhost:80 10.20.0.20`
+  ![Alt text](images/8.4.ws11.R.ws22.png)
   
 
+5. Для проверки, сработало ли подключение в обоих предыдущих пунктах, переходим во второй терминал (например, клавишами Alt + F2) и выполняем команду `telnet 127.0.0.1(=localhost) 8080`:
+  + ws11 
+    ![Alt text](images/8.5.1.ws11.png)
 
+  + ws21
+    ![Alt text](images/8.5.1.ws21.png)
+    
